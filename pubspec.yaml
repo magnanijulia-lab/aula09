@@ -1,0 +1,47 @@
+name: medfila_ai
+description: Plataforma inteligente de atendimento hospitalar
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # HTTP para requisições API
+  http: ^1.2.0
+  
+  # Armazenamento local (PERSISTÊNCIA)
+  shared_preferences: ^2.2.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Animações impressionantes
+  lottie: ^3.0.0
+  flutter_animate: ^4.0.0
+  
+  # Fontes modernas
+  google_fonts: ^8.1.0
+  
+  # Scanner de receitas
+  image_picker: ^1.0.7
+  
+  # Ícones bonitos
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  hive_generator: ^2.0.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/animations/
